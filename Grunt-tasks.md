@@ -12,6 +12,7 @@ This command is used to get the release out to the CDN.
 - pushes the commit (and anything unpushed) to the current branch
 - pushes the tag
 - creates a release on GitHub
+- TODO: also generate release screenshots (see below)
 
 #### Commands:
 `grunt release:prerelease` - bumps Y in x.x.x-zzzzz.Y (eg: 4.0.0-rc.1 becomes 4.0.0-rc.2)
@@ -28,3 +29,9 @@ _Set access to Repos only, nothing else is needed_
 
 - Set an ENV_VAR like this in your `~/.bashrc`:
 `export GH_ACCESS_TOK=thisisthepersonalkeyyougotfromgithub`
+
+### `grunt screenshots:release`
+Generate screenshots for milestone release which will be committed to GitHub and uses as reference for local screenshots during development, see below. TODO: This task needs to be hooked into `grunt release` as documented above, ie. it should not be invoked manually.
+
+### `grunt screenshots:local`
+Generate screenshots for current local stack and compare them to released screenshots. If differences are found, the console will provide a HTTP link to visually inspect the differences in a browser instance.
