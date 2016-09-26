@@ -31,7 +31,7 @@ _Set access to Repos only, nothing else is needed_
 `export GH_ACCESS_TOK=thisisthepersonalkeyyougotfromgithub`
 
 ### `grunt screenshots:release`
-Generate screenshots for milestone release which will be committed to GitHub and uses as reference for local screenshots during development, see below. TODO: This task needs to be hooked into `grunt release` as documented above, ie. it should not be invoked manually.
+Generate screenshots for milestone release which will be committed to GitHub and used as reference for local screenshots during development, see below. TODO: This task needs to be hooked into `grunt release` as documented above, ie. it should not be invoked manually.
 
 ### `grunt screenshots:local`
 Generate screenshots for current local stack and compare them to released screenshots. If differences are found, the console will provide a HTTP link to visually inspect the differences in a browser instance.
