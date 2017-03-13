@@ -1,0 +1,1 @@
+As always, don't forget to check the [Issues Page](https://github.com/Tradeshift/tradeshift-ui/issues) and the [Releases Page](https://github.com/Tradeshift/tradeshift-ui/releases) for the most up-to-date info.
