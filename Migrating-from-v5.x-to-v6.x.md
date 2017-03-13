@@ -34,7 +34,9 @@ This is happening so that the class can always be predicted from the name of the
 
 **Long answer:** When react parses the templates it only accepts totally valid (X)HTML, so our `ts-xxx` attributes were rejected. We tried looking into patching JSX so we can use our own tags but these accepted attributes are hardcoded in several different places in the React codebase, and we couldn't find a nice maintainable way of "fixing" it so we opted to change our markup.
 
-This also means that now code using UIComponents will be 100% valid (X)HTML which will probably help us down the road.
+This also means that now code using Tradeshift UI will be 100% valid (X)HTML which will probably help us down the road.
+
+## Tradeshift specific internal migration guide
 
 ### AngularJS Directives
 We decided not to change the existing AngularJS Directives we have in place for 2 reasons:
