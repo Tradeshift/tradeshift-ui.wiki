@@ -1,1 +1,5 @@
-Welcome to the tradeshift-ui wiki!
+Welcome to the Tradeshift UI wiki!
+
+If you want to start developing Tradeshift UI yourself, check out the [README](https://github.com/Tradeshift/tradeshift-ui/blob/master/README.md) and the [grunt tasks](https://github.com/Tradeshift/tradeshift-ui/wiki/Grunt-tasks).
+
+If you're looking for migration guides, check out the sidebar ->
