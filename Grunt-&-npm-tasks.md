@@ -44,6 +44,7 @@ _Set access to Repos only, nothing else is needed_
 
 ### `grunt jasmine`
 Generate a standalone test page with all our Jasmine tests bundled in, ready for testing on BrowserStack.
+No need to run manually, this step is included in `npm run test`.
 
 ### `grunt screenshots:release`
 Generate screenshots for milestone release which will be committed to GitHub and used as reference for local screenshots during development, see below. TODO: This task needs to be hooked into `grunt release` as documented above, ie. it should not be invoked manually.
@@ -56,7 +57,7 @@ Generate screenshots for current local stack and compare them to released screen
 Lint and fix all the code using eslint.
 
 ### `npm run test`
-After you've run `grunt jasmine` you can use this command to run all our unit tests on all supported browsers using the BrowserStack Runner.
+This command runs `grunt jasmine` to create the test bundles and then runs all the our unit tests on all supported browsers using the BrowserStack Runner.
 
 Make sure that the BrowserStack Automate credentials are set in the correct environment variables.
 
