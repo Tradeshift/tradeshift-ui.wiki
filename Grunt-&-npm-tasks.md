@@ -1,7 +1,10 @@
 ## Grunt tasks
 
 ### `grunt` or `grunt default`
-This is used for local development, starts a static file server and will watch for changes.
+This is used for local development, starts a static file server to serve `ts.js` on `localhost:10111` and will watch for changes in the source files.
+
+### `grunt dev`
+As above, but will also start the documentation website (as seen on [ui.tradeshift.com](http://ui.tradeshift.com/) on `localhost:10114`.
 
 ### `grunt dist`
 This command generates all the files that should be uploaded to CDN, but it doesn't upload.
