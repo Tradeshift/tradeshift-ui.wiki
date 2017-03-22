@@ -13,7 +13,7 @@
 * [General README](https://github.com/Tradeshift/tradeshift-ui/blob/master/README.md)
 
 #### Presentations
-* [Fake Your WebComponents! ('17 Feb)](https://github.com/Tradeshift/tradeshift-ui/wiki/Fake-Your-WebComponents!)
+* [Fake Your WebComponents! (February 2017)](https://github.com/Tradeshift/tradeshift-ui/wiki/Fake-Your-WebComponents!)
 
 ## Other Stuff
 * [Issues](https://github.com/Tradeshift/tradeshift-ui/issues)
