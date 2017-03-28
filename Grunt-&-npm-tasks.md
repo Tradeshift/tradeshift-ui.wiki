@@ -31,9 +31,13 @@ export AWS_SECRET_ACCESS_KEY=[Your AWS Secret Access Key]
 
 #### Commands:
 `grunt release:prerelease` - bumps Y in x.x.x-zzzzz.Y (eg: 4.0.0-rc.1 becomes 4.0.0-rc.2)
+
 `grunt release` - bumps the patch version
+
 `grunt release:minor` - bumps the minor version
+
 `grunt release:major` - bumps the major version
+
 `grunt release:6.6.6` - releases a specific version
 
 ### GitHub Access Token
