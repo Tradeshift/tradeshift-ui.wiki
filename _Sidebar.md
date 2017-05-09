@@ -14,7 +14,7 @@
 * [Migrating from v6.x to v7.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v6.x-to-v7.x)
 
 #### Developing Tradeshift UI
-* [Grunt and npm tasks](https://github.com/Tradeshift/tradeshift-ui/wiki/Grunt-&-npm-tasks)
+* [Grunt and Node tasks](https://github.com/Tradeshift/tradeshift-ui/wiki/Grunt-&-npm-tasks)
 * [General README](https://github.com/Tradeshift/tradeshift-ui/blob/master/README.md)
 
 ## Links
