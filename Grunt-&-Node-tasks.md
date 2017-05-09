@@ -22,6 +22,7 @@ Generate screenshots for current local stack and compare them to released screen
 ## Node tasks
 ### `yarn release`
 This command is used to get the release out to the CDN.
+It's just a wrapper for [release-it](https://github.com/webpro/release-it), check out the [config file](https://github.com/Tradeshift/tradeshift-ui/blob/master/.release.json) and [package.json](https://github.com/Tradeshift/tradeshift-ui/blob/master/package.json#L26) for more details.
 
 Make sure you have the correct AWS credentials set in your environment variables.
 
