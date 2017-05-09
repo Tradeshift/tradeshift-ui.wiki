@@ -12,6 +12,7 @@
 #### Migration Guides
 * [Migrating from v5.x to v6.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v5.x-to-v6.x)
 * [Migrating from v6.x to v7.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v6.x-to-v7.x)
+* [Migrating from v7.x to v8.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v7.x-to-v8.x)
 
 #### Developing Tradeshift UI
 * [Grunt and Node tasks](https://github.com/Tradeshift/tradeshift-ui/wiki/Grunt-&-npm-tasks)
