@@ -59,7 +59,7 @@ _Set access to Repos only, nothing else is needed_
 
 `yarn release -- 4.2.0` - releases a specific version
 
-### `yarn prerelease`
+### `yarn prelease`
 This command does almost the same as the one above, except for the following:
 - it bumps your current version number to `x.x.x-beta.x`
 - it releases a prerelease on GitHub
