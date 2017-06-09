@@ -20,7 +20,9 @@ Generate screenshots for milestone release which will be committed to GitHub and
 Generate screenshots for current local stack and compare them to released screenshots. If differences are found, the console will provide a HTTP link to visually inspect the differences in a browser instance.
 
 ## Node tasks
-### `yarn release`
+### `yarn release -- major`
+### `yarn release -- minor`
+### `yarn release -- patch`
 This command is used to get the release out to the CDN.
 It's just a wrapper for [release-it](https://github.com/webpro/release-it), check out the [config file](https://github.com/Tradeshift/tradeshift-ui/blob/master/.release.json) and [package.json](https://github.com/Tradeshift/tradeshift-ui/blob/master/package.json#L26) for more details.
 
