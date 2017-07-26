@@ -1,7 +1,7 @@
 ## Welcome to the Tradeshift UI Wiki!
 
 If you're developing your web app using Tradeshift UI, check out this short guide:
-* https://github.com/Tradeshift/tradeshift-ui/wiki/Development-using-Tradeshift-UI
+* [Development using Tradeshift UI](https://github.com/Tradeshift/tradeshift-ui/wiki/Development-using-Tradeshift-UI)
 
 If you want to start developing Tradeshift UI yourself:
 * check out the [README](https://github.com/Tradeshift/tradeshift-ui/blob/master/README.md),
