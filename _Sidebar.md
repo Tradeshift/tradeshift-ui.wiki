@@ -1,5 +1,6 @@
 ## Check these first
 * [ui.tradeshift.com](http://ui.tradeshift.com)
+* [Development using Tradeshift UI](https://github.com/Tradeshift/tradeshift-ui/wiki/Development-using-Tradeshift-UI)
 * [Chat with us on Gitter](https://gitter.im/tradeshift-ui/Lobby)
 
 ## Media
