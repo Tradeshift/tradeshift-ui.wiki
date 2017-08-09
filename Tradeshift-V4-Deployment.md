@@ -19,7 +19,7 @@ Once that is build and everything turns green, merge it into `master`.
 
 Go to tradeshift-puppet - that's your own personal *fork* of tradeshift puppet - and go to `testing`, which works like `master` here, and `git pull upstream testing`. Then create a branch called `tsui-xxx` and move to that. Then open `/hiera/versions.yaml`. Here you can pause and double-check that the file on your disk is identical to the one found online in the Tradeshift repository `testing` branch: https://github.com/Tradeshift/tradeshift-puppet/blob/testing/hiera/versions.yaml). Next, we'll need to generate a git log for all the stuff that happened between the old commit and the new commit.
 
-* OLDCOMMIT: Grab the SHA found in key `tradeshift::components::tradeshift_v4_apps_server::version:`.
+* OLDCOMMIT: Grab the SHA in `tradeshift::components::tradeshift_v4_apps_server::version:`.
 * NEWCOMMIT: In Apps, go to [Commits](https://github.com/Tradeshift/Apps/commits/master) and grab the SHA from your (merged) PR.
 
 In the Apps `master` branch you can now run:
@@ -35,7 +35,7 @@ Wolfgang von Strucker (1):
       release 6.1.0
 ```
 
-Copy the NEWCOMMIT to the clipboard at paste it into the YAML file. THEN Create a PR where you paste the generated shortlog into the description field.
+Copy the NEWCOMMIT to the clipboard at paste it into the YAML file at `tradeshift::components::tradeshift_v4_apps_server::version:`. Then Create a PR where you paste the generated shortlog into the description field.
 
 ```
 Let's bump it up! #6645 <<< THIS IS THE PR ID
