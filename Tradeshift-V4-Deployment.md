@@ -38,17 +38,28 @@ Wolfgang von Strucker (1):
 Copy the NEWCOMMIT to the clipboard at paste it into the YAML file. THEN Create a PR where you paste the generated shortlog into the description field.
 
 ```
-baron wants to merge 1 commit into Tradeshift:testing from baron:ts-9.0.3 
+Let's bump it up! #6645 <<< THIS IS THE PR ID
+baron wants to merge 1 commit into Tradeshift:testing from hydra:ts-9.0.3 
 ```
 
-Type `retest` in the GitHub interface for all eternity until the tests appear to take off. While you wait, have fun with the smoketests. Create a stack on AWS via https://ci-it.ts.sv/job/create-stack/build?delay=0sec.
+Type `retest` in the GitHub interface for all eternity until the tests appear to take off. While you wait, have fun with the smoketests by creating a stack on AWS via https://ci-it.ts.sv/job/create-stack/build?delay=0sec.
 
+* In `PULL_REQUEST_ID` you paste the Puppet PR ID (see above)
+* In `STACKNAME` you write something cool.
+* In `PURPOSE` ... you may have forgotten by now.
+* Increment `DECOMISSION_DATE` to one day later (or the stack will self destruct too soon)
+* Change `COMPONENT_SIZES` to `large` because larger is always better, also for the `DATABASE_SIZES`.
+* In `Components (Required for Smoke Tests)` you just check all of them.
 
+Click the `Build` near the bottom of the page and assume brace position.
+
+..
+..
+..
 
 
 
 Wait for build and tests to turn green, write `please merge` to merge your PR to testing.
-
 The code flows from testing, smoketest, stable and production, If we were lucky. If we break the smoke test we should fix it immediately, All developers are waiting for smoke test. Join the #smoketest to see what happens about your release.
 
 Create a stack on AWS. https://ci-it.ts.sv/job/create-stack/build?delay=0sec
