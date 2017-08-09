@@ -8,7 +8,7 @@ Once Tradeshift UI has been [teleported to CloudFront](Grunt-&-Node-tasks), the 
 
 Your Apps-Server must built, have master merged in and be green before you continue. You can see that a build is green at the bottom of the Pull Request or on [CircleCI](https://circleci.com/gh/Tradeshift/Apps-Server).
 
-Locate the *last* commit in that pull request (probably the commit that bumped to `config.json` file) and click to open. Locate the 40 character checksum hash that looks like `8695548a041951b310249caf440f8e532cd812ed` and copy it to the clipboard.
+After it has been merged to `master`, go to Apps-Server [Commits](https://github.com/Tradeshift/Apps-Server/commits/master) overview and copy the 40 character SHA from your (merged) PR to the clipboard. It looks something like `8695548a041951b310249caf440f8e532cd812ed`.
 
 * In Apps, create the branch `myinitials-update-runtime`.
 * In the `Dockerfile`, paste the checksum somewhere into the first line.
