@@ -11,10 +11,10 @@ Your Apps-Server must built, have master merged in and be green before you conti
 After it has been merged to `master`, go to Apps-Server [Commits](https://github.com/Tradeshift/Apps-Server/commits/master) overview and copy the 40 character SHA from your (merged) PR to the clipboard. It looks something like `8695548a041951b310249caf440f8e532cd812ed`.
 
 * In Apps, create the branch `myinitials-update-runtime`.
-* In the `Dockerfile`, paste the checksum somewhere into the first line.
+* In the `docker/Dockerfile` file, paste the checksum somewhere into the first line.
 * Make a pull request to `master`
 
-Once that is build and everything turns green, merged it into master.
+Once that is build and everything turns green, merge it into master.
 
 * In Apps, run `git shortlog --no-merges old commit...new commit`
 * Got the shortlog, like following
