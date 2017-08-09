@@ -17,11 +17,16 @@ After it has been merged to `master`, go to Apps-Server [Commits](https://github
 
 Once that is build and everything turns green, merge it into `master`.
 
-Go to tradeshift-puppet - that's your own personal *fork* of tradeshift puppet - and go to `testing`, which works like `master` here, and `git pull upstream testing`. Then create a branch called `tsui-xxx` and move to that. Then open `/hiera/versions.yaml`. Here you can pause and double-check that the file on your disk is identical to the one found online in the Tradeshift repository `testing` branch: https://github.com/Tradeshift/tradeshift-puppet/blob/testing/hiera/versions.yaml). Now grab the SHA found in key `tradeshift::components::tradeshift_v4_apps_server::version:`. This is the OLDCOMMIT.
+Go to tradeshift-puppet - that's your own personal *fork* of tradeshift puppet - and go to `testing`, which works like `master` here, and `git pull upstream testing`. Then create a branch called `tsui-xxx` and move to that. Then open `/hiera/versions.yaml`. Here you can pause and double-check that the file on your disk is identical to the one found online in the Tradeshift repository `testing` branch: https://github.com/Tradeshift/tradeshift-puppet/blob/testing/hiera/versions.yaml).
 
-Cool. In Apps, go to [Commits](https://github.com/Tradeshift/Apps/commits/master) and grab the SHA from your (merged) PR. This is the NEWCOMMIT. In Apps `master` you can now run 
+* Grab the SHA found in key `tradeshift::components::tradeshift_v4_apps_server::version:`. This is the OLDCOMMIT.
+* In Apps, go to [Commits](https://github.com/Tradeshift/Apps/commits/master) and grab the SHA from your (merged) PR. This is the NEWCOMMIT.
 
-`git shortlog --no-merges OLDCOMMIT..NEWCOMMIT`
+In the Apps `master` branch you can now run:
+
+```
+git shortlog --no-merges OLDCOMMIT..NEWCOMMIT`
+```
 
 which will produce something like:
 
@@ -30,15 +35,19 @@ Wolfgang von Strucker (1):
       release 6.1.0
 ```
 
-Don't copy this just yet. Instead, copy the NEWCOMMIT to the clipboard at paste it into the YAML file. Then copy the shortlog to the clipboard and create a PR where you paste the shortlog into the description field.
+Copy the NEWCOMMIT to the clipboard at paste it into the YAML file. THEN Create a PR where you paste the generated shortlog into the description field.
 
-tradeshift-puppet(/hiera/versions.yaml)
-Create PR with change to "tradeshift_v4_apps_server" which points to Apps' new commit.
-If you want to create a PR in tradeshift-pupet, you have to fork the tradeshift-puppet repo. Then you make a new branch based on origin/testing and push change the hiera/versions.yaml so it has the right hash in it for the component you’re changing.Then you push it to your own branchname,and then make the PR.
+```
+baron wants to merge 1 commit into Tradeshift:testing from baron:ts-9.0.3 
+```
 
-* You must make a commit in terminal, and create a PR with the shortlog you got from previous as description, Or you will got the static validation fail.
-* If you want to just test a stack, you can use [skip static validations] in the PR description. But if you want to update v4 versions in staging, sandbox and production, you need to provide a git shortlog for this change in the PR description. After that, just ask for a retest.
-* Wait for build & test turns to green, write `please merge` to merge your PR to testing. Only one line could be changed once.
+Type `retest` in the GitHub interface for all eternity until the tests appear to take off. While you wait, have fun with the smoketests. Create a stack on AWS via https://ci-it.ts.sv/job/create-stack/build?delay=0sec.
+
+
+
+
+
+Wait for build and tests to turn green, write `please merge` to merge your PR to testing.
 
 The code flows from testing, smoketest, stable and production, If we were lucky. If we break the smoke test we should fix it immediately, All developers are waiting for smoke test. Join the #smoketest to see what happens about your release.
 
