@@ -1,4 +1,4 @@
-# Approximately how to deploy new releases for Tradeshift (internally).
+_Approximately how to deploy new releases for Tradeshift (internally)_
 
 Once Tradeshift UI has been [teleported to CloudFront](Grunt-&-Node-tasks), the Apps-Server must be instructed to load the new version in all V4 apps. 
 
