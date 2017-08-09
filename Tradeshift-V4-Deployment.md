@@ -51,7 +51,7 @@ Type `retest` in the GitHub interface for all eternity until the tests appear to
 * Change `COMPONENT_SIZES` to `large` because larger is always better, also for the `DATABASE_SIZES`.
 * In `Components (Required for Smoke Tests)` you just check all of them.
 
-Click the `Build` near the bottom of the page and assume brace position.
+Click the `Build` near the bottom of the page. Assume brace position. If some service failed, go to https://rundeck.eu-west-1.test.ts.sv and locate your stack with the cool name. Run the tests again and again and again until pass.
 
 ..
 ..
