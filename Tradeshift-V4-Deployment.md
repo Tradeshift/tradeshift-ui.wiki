@@ -4,7 +4,7 @@ Once Tradeshift UI has been [teleported to CloudFront](Grunt-&-Node-tasks), the 
 
 * In Apps-Server, create the branch `myinitials-update-runtime`.
 * In the `config.json` file, bump the script version of Client-Runtime.
-* Run `npm start` the pull the corresponding LESS files down from the internet.
+* Run `npm start` to pull the corresponding LESS files down from the internet.
 * In Apps-Server, make a pull request of `myinitials-update-runtime` to `master`
 
 Your Apps-Server must built, have master merged in and be green before you continue. You can see that a build is green at the bottom of the Pull Request or on [CircleCI](https://circleci.com/gh/Tradeshift/Apps-Server).
