@@ -35,6 +35,11 @@ Wolfgang von Strucker (1):
       release 6.1.0
 ```
 
+We can use one click to run the smoketest and merge it to master.[Create a one-click task](https://ci-it.ts.sv/job/one-click/build?delay=0sec)
+COMPONENT: `v4_apps_server`
+COMPONENT_VERSION: `your commit`
+SHORTLOG: `above`
+
 Copy the NEWCOMMIT to the clipboard at paste it into the YAML file at `tradeshift::components::tradeshift_v4_apps_server::version:`. Then Create a PR where you paste the generated shortlog into the description field.
 
 ```
