@@ -17,35 +17,10 @@ After it has been merged to `master`, go to Apps-Server [Commits](https://github
 
 Once that is build and everything turns green, merge it into `master`.
 
-Go to tradeshift-puppet - that's your own personal *fork* of tradeshift puppet - and go to `testing`, which works like `master` here, and `git pull upstream testing`. Then create a branch called `tsui-xxx` and move to that. Then open `/hiera/versions.yaml`. Here you can pause and double-check that the file on your disk is identical to the one found online in the Tradeshift repository `testing` branch: https://github.com/Tradeshift/tradeshift-puppet/blob/testing/hiera/versions.yaml). Next, we'll need to generate a git log for all the stuff that happened between the old commit and the new commit.
-
-* OLDCOMMIT: Grab the SHA in found in key `...::tradeshift_v4_apps_server::version:`
-* NEWCOMMIT: In Apps, go to [Commits](https://github.com/Tradeshift/Apps/commits/master) and grab the SHA from your (merged) PR.
-
-In the Apps `master` branch you can now run:
-
-```
-git shortlog --no-merges OLDCOMMIT..NEWCOMMIT`
-```
-
-which will produce something like:
-
-```
-Wolfgang von Strucker (1):
-      release 6.1.0
-```
-
 We can use one click to run the smoketest and merge it to master.[Create a one-click task](https://ci-it.ts.sv/job/one-click/build?delay=0sec)
 * COMPONENT: `v4_apps_server`
 * COMPONENT_VERSION: `NEWCOMMIT`
 * SHORTLOG: `above`
-
-Copy the NEWCOMMIT to the clipboard at paste it into the YAML file at `tradeshift::components::tradeshift_v4_apps_server::version:`. Then Create a PR where you paste the generated shortlog into the description field.
-
-```
-Let's bump it up! #6645 <<< THIS IS THE PR ID
-baron wants to merge 1 commit into Tradeshift:testing from hydra:ts-9.0.3 
-```
 
 Type `retest` in the GitHub interface for all eternity until the tests appear to take off. While you wait, have fun with the smoketests by creating a stack on AWS via https://ci-it.ts.sv/job/create-stack/build?delay=0sec.
 
@@ -77,3 +52,32 @@ Make sure the PULL_REQUEST_ID is what you make on tradeshift_puppet
 ### If we want to test new version of ui component. Just update the `config.local.json.erb` in tradeshift-pupet and create a PR.
 
 God bless me.
+
+# DEPRECATED PROCEDURE
+
+(this used to go after Apps merge to `master`)
+
+Go to tradeshift-puppet - that's your own personal *fork* of tradeshift puppet - and go to `testing`, which works like `master` here, and `git pull upstream testing`. Then create a branch called `tsui-xxx` and move to that. Then open `/hiera/versions.yaml`. Here you can pause and double-check that the file on your disk is identical to the one found online in the Tradeshift repository `testing` branch: https://github.com/Tradeshift/tradeshift-puppet/blob/testing/hiera/versions.yaml). Next, we'll need to generate a git log for all the stuff that happened between the old commit and the new commit.
+
+* OLDCOMMIT: Grab the SHA in found in key `...::tradeshift_v4_apps_server::version:`
+* NEWCOMMIT: In Apps, go to [Commits](https://github.com/Tradeshift/Apps/commits/master) and grab the SHA from your (merged) PR.
+
+In the Apps `master` branch you can now run:
+
+```
+git shortlog --no-merges OLDCOMMIT..NEWCOMMIT`
+```
+
+which will produce something like:
+
+```
+Wolfgang von Strucker (1):
+      release 6.1.0
+```
+
+Copy the NEWCOMMIT to the clipboard at paste it into the YAML file at `tradeshift::components::tradeshift_v4_apps_server::version:`. Then Create a PR where you paste the generated shortlog into the description field.
+
+```
+Let's bump it up! #6645 <<< THIS IS THE PR ID
+baron wants to merge 1 commit into Tradeshift:testing from hydra:ts-9.0.3 
+```
