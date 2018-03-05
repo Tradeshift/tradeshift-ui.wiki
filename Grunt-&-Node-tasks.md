@@ -92,3 +92,6 @@ This is a shorthand for `grunt dist`
 ### `yarn build-jasmine`
 This is a shorthand for `grunt jasmine`
 
+### `yarn gh-pages`
+Generate the documentation and push the the `docs/dist` folder to the `gh-pages-update` branch. This branch may then be merged to the `gh-pages` branch to publish the documentation on http://ui.tradeshift.com.
+
