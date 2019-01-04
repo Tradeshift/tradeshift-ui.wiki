@@ -12,6 +12,12 @@
 * Non-latin scripts
 * Timezones
 * Date-time-formats
+* Sorting and string comparison
+* Calendar differences
+* Currency formatting
+* Number formatting
+* Address formatting
+* Unit of measure
 
 **Mobile support:** 
 * How does your component work on a phone or tablet? 
