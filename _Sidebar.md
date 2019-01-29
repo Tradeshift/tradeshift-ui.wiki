@@ -11,6 +11,10 @@
 ## Guides & README
 
 #### Migration Guides
+* [Migrating from v11.x to v12.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v11.x-to-v12.x)
+* [Migrating from v10.x to v11.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v10.x-to-v11.x)
+* [Migrating from v9.x to v10.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v9.x-to-v10.x)
+* [Migrating from v8.x to v9.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v8.x-to-v9.x)
 * [Migrating from v7.x to v8.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v7.x-to-v8.x)
 * [Migrating from v6.x to v7.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v6.x-to-v7.x)
 * [Migrating from v5.x to v6.x](https://github.com/Tradeshift/tradeshift-ui/wiki/Migrating-from-v5.x-to-v6.x)
