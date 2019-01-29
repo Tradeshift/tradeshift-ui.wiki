@@ -1,11 +1,3 @@
-## We've removed all the old color mappings
-
-We've introduced new colors, and instead of `@ts-black`, now you need to reference them as `@ts-color-black`.
-
-They've also changed a lot, so it's worth the time to go through your code and make sure that all the colors line up with your expectations.
-
-[Colors docs](http://ui.tradeshift.com/v12/#appendix/colors/)
-
 ## We've changed the look of every component
 
 Every component follows a more flat and simple look, it might require some refactoring of your existing custom CSS to make sure everything fits.
@@ -57,6 +49,14 @@ compared to the old one:
 ```
 
 [Layout docs](http://ui.tradeshift.com/v12/#getstarted/layout.html)
+
+## We've removed all the old color mappings
+
+We've introduced new colors, and instead of `@ts-black`, now you need to reference them as `@ts-color-black`.
+
+They've also changed a lot, so it's worth the time to go through your code and make sure that all the colors line up with your expectations.
+
+[Colors docs](http://ui.tradeshift.com/v12/#appendix/colors/)
 
 ## The `Header` is replacing the `TopBar`
 
