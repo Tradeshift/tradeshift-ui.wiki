@@ -9,7 +9,7 @@ If you do this, there are no guarantees that when we release a new version of Tr
 We reserve that namespace for Tradeshift UI and all the components, we often work on new features that aren't exposed on the documentation site ( http://ui.tradeshift.com/ ), but the CSS for them is loaded on every page. It might have similar consequences like above.
 
 
-* Always use `@ts-*` variables for colors (`@ts-${colorname}`), units (`@ts-unit-*`), z-indexes (`$ts-zindex-*`) (maybe with some extra math (like this: `z-index: @ts-zindex-topbar + 1;`)), font families (`@ts-fontstack-*`), font sizes (`@ts-fontsize-*`) and animation durations (`@ts-transition-*`).
+* Always use `@ts-*` variables for colors (`@ts-color-${colorname}`), units (`@ts-unit-*`), z-indexes (`$ts-zindex-*`) (maybe with some extra math (like this: `z-index: @ts-zindex-topbar + 1;`)), font families (`@ts-fontstack-*`), font sizes (`@ts-fontsize-*`) and animation durations (`@ts-transition-*`).
 
 Variables from Tradeshift UI: https://github.com/Tradeshift/tradeshift-ui/blob/master/src/runtime/less/ts-variables.less
 
