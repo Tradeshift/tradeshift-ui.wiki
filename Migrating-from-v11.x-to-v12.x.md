@@ -73,3 +73,11 @@ Instead of having tabs both in the `TopBar`/`Header` and an attached page-level 
 As a workaround for having multiple levels of page-level tabs, you can wrap your content inside a `Board`, and add tabs to it, effectively enabling a second level of tabs.
 
 [Boards docs](http://ui.tradeshift.com/v12/#components/boards/)
+
+## How to use v12 in v4
+1. `import '@tradeshift/tradeshift-ui-v12' from src/v4apps/ui/12/nodemodules`
+2. Add `"manualLayout": true,` in the manifest.json.
+3. Add `data-ts="Main", data-ts="Content",data-ts="Panel"` as new layout in your main page.
+4. Change the `Topbar` to `Header` and put an icon in the `Header`.
+5. If you have `panel apps` which use `tradeshift-ui-v11`, You have to use `ts.io` to isolate the `panel app`
+6. Sit down with designer and fix style to fit the new look of your app.
